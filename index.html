@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Amigo - Segurança Digital para a Melhor Idade</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+
+    <!-- CABEÇALHO DO APLICATIVO -->
+    <header class="cabecalho">
+        <h1 class="cabecalho-titulo">🛡️ Guia Amigo</h1>
+        <p class="cabecalho-subtitulo">Sua navegação na internet de forma segura e simples</p>
+    </header>
+
+    <!-- CONTAINER DE CONTEÚDO -->
+    <main class="container">
+
+        <!-- CARTÃO INTRODUTÓRIO -->
+        <section class="cartao-intro">
+            <h2>Olá! Que bom ter você aqui! 😊</h2>
+            <p>Este guia foi feito especialmente para ajudar você a usar o celular com tranquilidade, sem medo de cair em golpes.</p>
+            <div class="instrucao-zoom">
+                💡 <strong>Dica de leitura:</strong> Se as letras estiverem pequenas, você pode aumentá-las afastando dois dedos na tela do celular!
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DICAS IMPORTANTES -->
+        <section aria-label="Dicas de Segurança">
+            <h3 class="titulo-secao">📖 Dicas Importantes</h3>
+
+            <!-- DICA 1 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 1. O Golpe do "Parente com Número Novo"
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Alguém manda mensagem no seu WhatsApp fingindo ser seu filho, neto ou parente. Eles usam uma foto conhecida, dizem que mudaram de número e pedem dinheiro urgente.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Nunca transfira dinheiro, não faça PIX e não pague boletos na hora.</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Desligue a conversa e ligue para o <strong>número antigo</strong> do seu parente. Se ele não atender, faça uma ligação comum de telefone para confirmar antes de tomar qualquer atitude.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- DICA 2 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 2. Mensagens com Links de Sorteios ou Brindes
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Chegam mensagens no seu celular dizendo que você ganhou um prêmio, uma vaga de emprego fantástica ou um desconto enorme em lojas conhecidas. Geralmente pedem para clicar em um link.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Ao clicar no link, bandidos podem roubar suas senhas e bloquear seu WhatsApp.</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Lembre-se do ditado: "Quando a esmola é muita, o santo desconfia". Nunca clique em links suspeitos. Apague a mensagem imediatamente.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- DICA 3 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 3. Ligações de Falsos Atendentes de Banco
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Uma pessoa educada liga dizendo ser do seu banco. Ela diz que sua conta foi invadida e que você precisa confirmar seus dados ou sua senha para bloquear a invasão.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Bancos de verdade nunca ligam pedindo senhas, códigos enviados por SMS ou pedindo para fazer transferências de "teste".</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Desligue o telefone na mesma hora. Vá até sua agência física ou ligue para o número oficial que está escrito atrás do seu cartão bancário.</p>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <!-- SEÇÃO: TESTE SEU CONHECIMENTO (QUIZ INTERATIVO) -->
+        <section class="secao-quiz" aria-label="Teste seus conhecimentos">
+            <h3 class="titulo-secao">🎮 Jogo da Segurança</h3>
+            <p style="margin-bottom: 20px;">Treine o que aprendeu! Responda à pergunta abaixo tocando na opção correta:</p>
+
+            <div class="quiz-pergunta">
+                O seu neto manda uma mensagem de um número desconhecido pedindo um PIX urgente para pagar uma conta. O que você deve fazer?
+            </div>
+
+            <!-- Formulário interativo usando apenas seletores CSS -->
+            <div class="quiz-container">
+                
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-errada-1">
+                    <span>Fazer o PIX rapidamente para ajudar meu neto o quanto antes.</span>
+                </label>
+
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-correta">
+                    <span>Fazer uma ligação comum para o número antigo do meu neto para conferir.</span>
+                </label>
+
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-errada-2">
+                    <span>Passar os dados do meu cartão para a pessoa fazer o pagamento por mim.</span>
+                </label>
+
+                <!-- Feedback Visual com base na resposta selecionada (Lógica CSS) -->
+                <div class="resultado-errado">
+                    <h4 style="color: var(--cor-alerta); margin-bottom: 8px;">❌ Opa! Essa resposta é perigosa.</h4>
+                    <p>Fazer o PIX sem confirmar ou passar os dados do seu cartão pode fazer você perder seu dinheiro. Tente outra opção!</p>
+                </div>
+
+                <div class="resultado-correto">
+                    <h4 style="color: var(--cor-sucesso); margin-bottom: 8px;">🎉 Excelente! Você acertou! 🥳</h4>
+                    <p>Sempre confirme a identidade do parente fazendo uma chamada direta para ele. Você está muito seguro!</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BARRA FIXA DE EMERGÊNCIA (Sempre ao alcance do dedão) -->
+    <div class="barra-emergencia">
+        <!-- Substitua o número 'tel:...' pelo telefone de um filho ou parente próximo -->
+        <a href="tel:0800000000" class="botao-emergencia" aria-label="Ligar para alguém de confiança">
+            <span>🚨</span> Ficou na dúvida? Clique aqui para Ligar!
+        </a>
+    </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Amigo - Segurança Digital para a Melhor Idade</title>
+    <style>
+        /* ==========================================================================
+           1. VARIÁVEIS DE DESIGN E ACESSIBILIDADE (Alto Contraste e Escalonamento)
+           ========================================================================== */
+        :root {
+            --cor-fundo: #FAFAF9; /* Fundo off-white para reduzir cansaço visual */
+            --cor-texto: #1C1917; /* Texto quase preto para contraste máximo */
+            --cor-primaria: #1E3A8A; /* Azul escuro firme e confiável */
+            --cor-primaria-suave: #EFF6FF; /* Azul suave para fundos secundários */
+            --cor-sucesso: #15803D; /* Verde para acertos e segurança */
+            --cor-sucesso-suave: #DCFCE7;
+            --cor-alerta: #B91C1C; /* Vermelho para perigos e golpes */
+            --cor-alerta-suave: #FEE2E2;
+            --cor-destaque: #D97706; /* Laranja escuro para avisos e atenção */
+            --cor-borda: #E7E5E4;
+            --fonte-principal: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Suporte ao modo escuro do sistema se o usuário preferir */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --cor-fundo: #121212;
+                --cor-texto: #F5F5F4;
+                --cor-primaria: #3B82F6;
+                --cor-primaria-suave: #1E293B;
+                --cor-sucesso: #22C55E;
+                --cor-sucesso-suave: #14532D;
+                --cor-alerta: #EF4444;
+                --cor-alerta-suave: #7F1D1D;
+                --cor-destaque: #F59E0B;
+                --cor-borda: #292524;
+            }
+        }
+
+        /* ==========================================================================
+           2. ESTILOS GERAIS E RESET
+           ========================================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--fonte-principal);
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            font-size: 22px; /* Fonte base aumentada para facilitar a leitura */
+            line-height: 1.6;
+            padding-bottom: 120px; /* Espaço para o botão de emergência fixo no rodapé */
+        }
+
+        /* Foco ultra-visível para acessibilidade por teclado/leitores de tela */
+        *:focus-visible {
+            outline: 5px solid var(--cor-destaque);
+            outline-offset: 3px;
+        }
+
+        /* ==========================================================================
+           3. CABEÇALHO (HEADER)
+           ========================================================================== */
+        .cabecalho {
+            background-color: var(--cor-primaria);
+            color: #FFFFFF;
+            padding: 24px 16px;
+            text-align: center;
+            border-bottom: 6px solid var(--cor-destaque);
+        }
+
+        .cabecalho-titulo {
+            font-size: 38px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .cabecalho-subtitulo {
+            font-size: 22px;
+            font-weight: 400;
+            opacity: 0.95;
+        }
+
+        /* ==========================================================================
+           4. CONTAINER PRINCIPAL E INTRODUÇÃO
+           ========================================================================== */
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        .cartao-intro {
+            background-color: var(--cor-primaria-suave);
+            border: 3px solid var(--cor-primaria);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .cartao-intro h2 {
+            font-size: 28px;
+            color: var(--cor-primaria);
+            margin-bottom: 12px;
+        }
+
+        .instrucao-zoom {
+            background-color: var(--cor-fundo);
+            border: 2px dashed var(--cor-borda);
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 16px;
+            font-size: 18px;
+            display: inline-block;
+        }
+
+        /* ==========================================================================
+           5. SEÇÃO DE DICAS (Accordion usando detalhes HTML5 nativo)
+           ========================================================================== */
+        .titulo-secao {
+            font-size: 28px;
+            margin-bottom: 16px;
+            border-bottom: 4px solid var(--cor-primaria);
+            padding-bottom: 8px;
+            color: var(--cor-primaria);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Bloco sanfona de dicas */
+        .dica-accordion {
+            background-color: #FFFFFF;
+            border: 3px solid var(--cor-borda);
+            border-radius: 12px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            transition: border-color 0.2s ease;
+        }
+
+        /* Estilo quando o sistema de cores preferir escuro */
+        @media (prefers-color-scheme: dark) {
+            .dica-accordion {
+                background-color: #1C1917;
+            }
+        }
+
+        .dica-accordion[open] {
+            border-color: var(--cor-primaria);
+        }
+
+        /* Área de clique para abrir (Summary) */
+        .dica-titulo {
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none; /* Esconde a setinha nativa padrão */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            background-color: #FFFFFF;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .dica-titulo {
+                background-color: #1C1917;
+            }
+        }
+
+        /* Setinha customizada grande para idosos visualizarem bem */
+        .dica-titulo::after {
+            content: "➕";
+            font-size: 20px;
+            color: var(--cor-primaria);
+            transition: transform 0.2s ease;
+        }
+
+        .dica-accordion[open] .dica-titulo::after {
+            content: "➖";
+        }
+
+        .dica-conteudo {
+            padding: 20px;
+            border-top: 2px solid var(--cor-borda);
+            background-color: var(--cor-fundo);
+        }
+
+        /* Blocos de Alerta e Segurança */
+        .bloco-perigo {
+            background-color: var(--cor-alerta-suave);
+            border-left: 8px solid var(--cor-alerta);
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            color: var(--cor-texto);
+        }
+
+        .bloco-perigo h4 {
+            color: var(--cor-alerta);
+            font-size: 22px;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bloco-seguro {
+            background-color: var(--cor-sucesso-suave);
+            border-left: 8px solid var(--cor-sucesso);
+            padding: 16px;
+            border-radius: 8px;
+            color: var(--cor-texto);
+        }
+
+        .bloco-seguro h4 {
+            color: var(--cor-sucesso);
+            font-size: 22px;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* ==========================================================================
+           6. QUIZ INTERATIVO (Apenas HTML + CSS!)
+           ========================================================================== */
+        .secao-quiz {
+            background-color: var(--cor-primaria-suave);
+            border: 3px solid var(--cor-primaria);
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 40px;
+        }
+
+        .quiz-pergunta {
+            font-size: 22px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Esconder os inputs de rádio nativos */
+        .quiz-opcao input[type="radio"] {
+            position: absolute;
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        /* Botões de opção grandes e fáceis de tocar */
+        .quiz-opcao {
+            display: block;
+            background-color: #FFFFFF;
+            border: 3px solid var(--cor-borda);
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            cursor: pointer;
+            font-size: 20px;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .quiz-opcao {
+                background-color: #1C1917;
+            }
+        }
+
+        /* Efeito Hover e foco simulado na opção */
+        .quiz-opcao:hover {
+            border-color: var(--cor-primaria);
+            background-color: var(--cor-primaria-suave);
+        }
+
+        /* Feedback visual nativo quando selecionado */
+        .quiz-opcao input[type="radio"]:checked + span {
+            font-weight: bold;
+        }
+
+        .quiz-opcao input[type="radio"]:checked + span::before {
+            content: "🔘 ";
+            color: var(--cor-primaria);
+        }
+
+        .quiz-opcao span::before {
+            content: "⚪ ";
+            font-size: 22px;
+            margin-right: 8px;
+        }
+
+        /* Esconder os cartões de resultado inicialmente */
+        .resultado-correto, .resultado-errado {
+            display: none;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 16px;
+            animation: surgir 0.3s ease-out;
+        }
+
+        /* Lógica CSS pura para exibir a resposta correta/errada */
+        #opcao-errada-1:checked ~ .resultado-errado,
+        #opcao-errada-2:checked ~ .resultado-errado {
+            display: block;
+            background-color: var(--cor-alerta-suave);
+            border: 3px solid var(--cor-alerta);
+        }
+
+        #opcao-correta:checked ~ .resultado-correto {
+            display: block;
+            background-color: var(--cor-sucesso-suave);
+            border: 3px solid var(--cor-sucesso);
+        }
+
+        @keyframes surgir {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ==========================================================================
+           7. BARRA FIXA DE SUPORTE E EMERGÊNCIA (Fácil acesso sempre)
+           ========================================================================== */
+        .barra-emergencia {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #FFFFFF;
+            border-top: 5px solid var(--cor-destaque);
+            padding: 16px;
+            box-shadow: 0 -8px 24px rgba(0,0,0,0.15);
+            z-index: 1000;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .barra-emergencia {
+                background-color: #1C1917;
+            }
+        }
+
+        .botao-emergencia {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--cor-alerta);
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 24px;
+            font-weight: 800;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 6px 12px rgba(185, 28, 28, 0.3);
+            transition: transform 0.1s ease, background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .botao-emergencia:active {
+            transform: scale(0.98);
+            background-color: #991B1B;
+        }
+
+        /* ==========================================================================
+           8. RESPONSIVIDADE E ADAPTABILIDADE
+           ========================================================================== */
+        @media (max-width: 480px) {
+            body {
+                font-size: 20px;
+            }
+            .cabecalho-titulo {
+                font-size: 32px;
+            }
+            .dica-titulo {
+                font-size: 21px;
+            }
+            .botao-emergencia {
+                font-size: 20px;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO DO APLICATIVO -->
+    <header class="cabecalho">
+        <h1 class="cabecalho-titulo">🛡️ Guia Amigo</h1>
+        <p class="cabecalho-subtitulo">Sua navegação na internet de forma segura e simples</p>
+    </header>
+
+    <!-- CONTAINER DE CONTEÚDO -->
+    <main class="container">
+
+        <!-- CARTÃO INTRODUTÓRIO -->
+        <section class="cartao-intro">
+            <h2>Olá! Que bom ter você aqui! 😊</h2>
+            <p>Este guia foi feito especialmente para ajudar você a usar o celular com tranquilidade, sem medo de cair em golpes.</p>
+            <div class="instrucao-zoom">
+                💡 <strong>Dica de leitura:</strong> Se as letras estiverem pequenas, você pode aumentá-las afastando dois dedos na tela do celular!
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DICAS IMPORTANTES -->
+        <section aria-label="Dicas de Segurança">
+            <h3 class="titulo-secao">📖 Dicas Importantes</h3>
+
+            <!-- DICA 1 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 1. O Golpe do "Parente com Número Novo"
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Alguém manda mensagem no seu WhatsApp fingindo ser seu filho, neto ou parente. Eles usam uma foto conhecida, dizem que mudaram de número e pedem dinheiro urgente.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Nunca transfira dinheiro, não faça PIX e não pague boletos na hora.</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Desligue a conversa e ligue para o <strong>número antigo</strong> do seu parente. Se ele não atender, faça uma ligação comum de telefone para confirmar antes de tomar qualquer atitude.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- DICA 2 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 2. Mensagens com Links de Sorteios ou Brindes
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Chegam mensagens no seu celular dizendo que você ganhou um prêmio, uma vaga de emprego fantástica ou um desconto enorme em lojas conhecidas. Geralmente pedem para clicar em um link.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Ao clicar no link, bandidos podem roubar suas senhas e bloquear seu WhatsApp.</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Lembre-se do ditado: "Quando a esmola é muita, o santo desconfia". Nunca clique em links suspeitos. Apague a mensagem imediatamente.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- DICA 3 -->
+            <details class="dica-accordion">
+                <summary class="dica-titulo">
+                    🟢 3. Ligações de Falsos Atendentes de Banco
+                </summary>
+                <div class="dica-conteudo">
+                    <p>Uma pessoa educada liga dizendo ser do seu banco. Ela diz que sua conta foi invadida e que você precisa confirmar seus dados ou sua senha para bloquear a invasão.</p>
+                    
+                    <div class="bloco-perigo">
+                        <h4>⚠️ Atenção!</h4>
+                        <p>Bancos de verdade nunca ligam pedindo senhas, códigos enviados por SMS ou pedindo para fazer transferências de "teste".</p>
+                    </div>
+
+                    <div class="bloco-seguro">
+                        <h4>✅ Como agir com segurança:</h4>
+                        <p>Desligue o telefone na mesma hora. Vá até sua agência física ou ligue para o número oficial que está escrito atrás do seu cartão bancário.</p>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <!-- SEÇÃO: TESTE SEU CONHECIMENTO (QUIZ INTERATIVO) -->
+        <section class="secao-quiz" aria-label="Teste seus conhecimentos">
+            <h3 class="titulo-secao">🎮 Jogo da Segurança</h3>
+            <p style="margin-bottom: 20px;">Treine o que aprendeu! Responda à pergunta abaixo tocando na opção correta:</p>
+
+            <div class="quiz-pergunta">
+                O seu neto manda uma mensagem de um número desconhecido pedindo um PIX urgente para pagar uma conta. O que você deve fazer?
+            </div>
+
+            <!-- Formulário interativo usando apenas seletores CSS -->
+            <div class="quiz-container">
+                
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-errada-1">
+                    <span>Fazer o PIX rapidamente para ajudar meu neto o quanto antes.</span>
+                </label>
+
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-correta">
+                    <span>Fazer uma ligação comum para o número antigo do meu neto para conferir.</span>
+                </label>
+
+                <label class="quiz-opcao">
+                    <input type="radio" name="pergunta-quiz" id="opcao-errada-2">
+                    <span>Passar os dados do meu cartão para a pessoa fazer o pagamento por mim.</span>
+                </label>
+
+                <!-- Feedback Visual com base na resposta selecionada (Lógica CSS) -->
+                <div class="resultado-errado">
+                    <h4 style="color: var(--cor-alerta); margin-bottom: 8px;">❌ Opa! Essa resposta é perigosa.</h4>
+                    <p>Fazer o PIX sem confirmar ou passar os dados do seu cartão pode fazer você perder seu dinheiro. Tente outra opção!</p>
+                </div>
+
+                <div class="resultado-correto">
+                    <h4 style="color: var(--cor-sucesso); margin-bottom: 8px;">🎉 Excelente! Você acertou! 🥳</h4>
+                    <p>Sempre confirme a identidade do parente fazendo uma chamada direta para ele. Você está muito seguro!</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BARRA FIXA DE EMERGÊNCIA (Sempre ao alcance do dedão) -->
+    <div class="barra-emergencia">
+        <!-- Substitua o número 'tel:...' pelo telefone de um filho ou parente próximo -->
+        <a href="tel:0800000000" class="botao-emergencia" aria-label="Ligar para alguém de confiança">
+            <span>🚨</span> Ficou na dúvida? Clique aqui para Ligar!
+        </a>
+    </div>
+
+</body>
+</html>
